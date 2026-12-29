@@ -35,6 +35,6 @@ When the category lives in the hostname rather than the tagline:
 
 ## The test
 
-Say the name out loud on a phone call. Can the other person type it without a follow-up question? Does it show the city? Does it show the product? **ABQ.Coffee** passes all three — which is why it is [offered at $100,000 via Escrow.com](/#acquisition).
+Say the name out loud on a phone call. Can the other person type it without a follow-up question? Does it show the city? Does it show the product? **ABQ.Coffee** passes all three — which is why it is [for sale — serious offers considered](/#acquisition).
 
 Reading next: [Why ABQ.Coffee](/insights/why-abq-coffee/) · [The Albuquerque scene](/insights/albuquerque-coffee-scene/)

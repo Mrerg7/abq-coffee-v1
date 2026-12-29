@@ -27,12 +27,12 @@ interface Props {
 }
 
 const {
-  title = `${SITE.name} — Albuquerque Coffee Domain for Sale, ${SITE.priceDisplay}`,
-  description = `${SITE.domain} is for sale — a premium city + category domain for Albuquerque cafes, roasters, and coffee carts. Asking ${SITE.priceDisplay} via Escrow.com.`,
+  title = `${SITE.name} — Albuquerque Coffee Domain for Sale`,
+  description = `${SITE.domain} is for sale — a premium city + category domain for Albuquerque cafes, roasters, and coffee carts. Serious offers considered.`,
   ogImage = SITE.ogImage,
   ogType = 'website',
   robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-  keywords = 'ABQ.Coffee, abq.coffee domain for sale, Albuquerque coffee domain, coffee domain for sale, ABQ coffee brand, premium .coffee domain, domain for sale $100,000',
+  keywords = 'ABQ.Coffee, abq.coffee domain for sale, Albuquerque coffee domain, coffee domain for sale, ABQ coffee brand, premium .coffee domain, domain for sale',
   breadcrumbs = [],
   article,
   schemas = [],
@@ -81,8 +81,8 @@ const articleSchema =
         image: ogImage,
         datePublished: article?.publishedTime,
         dateModified: article?.modifiedTime ?? article?.publishedTime,
-        author: { '@type': 'Organization', name: SITE.seller, url: SITE.url },
-        publisher: { '@type': 'Organization', name: SITE.seller, url: SITE.url },
+        author: { '@type': 'Organization', name: SITE.domain, url: SITE.url },
+        publisher: { '@type': 'Organization', name: SITE.domain, url: SITE.url },
         mainEntityOfPage: canonicalUrl,
         keywords: keywords.split(',').map((k) => k.trim()),
         inLanguage: 'en-US',
@@ -93,7 +93,7 @@ const baseSchemas: Record<string, unknown>[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: SITE.seller,
+    name: SITE.domain,
     url: SITE.url,
     logo: `${SITE.url}/favicon.svg`,
     email: SITE.email,
@@ -126,50 +126,13 @@ const baseSchemas: Record<string, unknown>[] = [
   },
   {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'Thing',
     name: `${SITE.domain} Premium Domain Name`,
-    description: `Exact-match city + category .coffee domain for Albuquerque cafes, roasters, and coffee carts. Available for acquisition at ${SITE.priceDisplay}.`,
+    description: `Exact-match city + category .coffee domain for Albuquerque cafes, roasters, and coffee carts. Serious offers considered.`,
     url: SITE.url,
     category: 'Premium Domain Name',
     image: [ogImage],
     brand: { '@type': 'Brand', name: SITE.domain },
-    offers: {
-      '@type': 'Offer',
-      url: `${SITE.url}/#acquisition`,
-      price: SITE.price,
-      priceCurrency: SITE.priceCurrency,
-      availability: 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
-      priceValidUntil: SITE.priceValidUntil,
-      validFrom: '2026-09-08',
-      eligibleTransactionType: 'https://schema.org/FullPurchaseTransaction',
-      seller: { '@type': 'Organization', name: SITE.seller, url: SITE.url, email: SITE.email },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        applicableCountry: 'US',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: SITE.priceCurrency },
-        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 2,
-            unitCode: 'DAY',
-          },
-          transitTime: {
-            '@type': 'QuantitativeValue',
-            minValue: 0,
-            maxValue: 3,
-            unitCode: 'DAY',
-          },
-        },
-      },
-    },
   },
 ];
 
@@ -193,7 +156,7 @@ const allSchemas = [
     <meta name="robots" content={robots} />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
     <meta name="google-site-verification" content={SITE.googleSiteVerification} />
-    <meta name="author" content={SITE.seller} />
+    <meta name="author" content="abq.coffee" />
     {canonicalUrl && <link rel="alternate" hreflang="en" href={canonicalUrl} />}
     {canonicalUrl && <link rel="alternate" hreflang="x-default" href={canonicalUrl} />}
 
@@ -248,7 +211,7 @@ const allSchemas = [
     >
       <span class="leading-tight">
         <span class="block text-[10px] uppercase tracking-[0.16em] text-roast-300">Domain for sale</span>
-        <span class="block font-display text-lg font-semibold text-cream-100">{SITE.priceDisplay}</span>
+        <span class="block font-display text-lg font-semibold text-cream-100">Serious offers considered</span>
       </span>
       <span class="inline-flex min-h-10 items-center rounded-full bg-roast-300 px-5 text-sm font-medium text-roast-950">
         Make an offer

@@ -32,4 +32,4 @@ Several ABQ roasters distribute bags to cafes, offices, and gyms across the metr
 
 Every segment above searches with the same two tokens: **ABQ** (or Albuquerque) and **coffee**. A brand that owns both in its hostname — [ABQ.Coffee](/) — arrives pre-matched to the query, from the Nob Hill patio to the West Side drive-thru.
 
-The domain is [available at $100,000 via Escrow.com](/#acquisition). Serious inquiries: [sales@desertrich.com](mailto:sales@desertrich.com?subject=Domain%20Inquiry%3A%20ABQ.Coffee).
+The domain is [for sale — serious offers considered](/#acquisition). Serious inquiries: [sales@desertrich.com](mailto:sales@desertrich.com?subject=Offer%3A%20abq.coffee).

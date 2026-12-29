@@ -31,6 +31,6 @@ A single neighborhood cafe. A specialty roaster selling bags wholesale and by su
 
 ## The offer
 
-ABQ.Coffee — offered at **$100,000 USD**, escrow-protected via Escrow.com, clean title, transfer typically within 0–5 business days of cleared payment.
+ABQ.Coffee is for sale — serious offers considered. Transfers go through an escrow provider chosen by buyer and seller. Clean title, transfer typically within 0–5 business days of cleared payment.
 
-Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Domain%20Inquiry%3A%20ABQ.Coffee)** or the [inquiry form](/#acquisition).
+Serious inquiries: **[sales@desertrich.com](mailto:sales@desertrich.com?subject=Offer%3A%20abq.coffee)** or the [offer section](/#acquisition).

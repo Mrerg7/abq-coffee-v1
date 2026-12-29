@@ -30,4 +30,4 @@ A shop that publishes its altitude-aware recipes — on the menu, in the bag not
 
 That is the content engine a brand on **ABQ.Coffee** would run from day one: the city name in the domain, the altitude knowledge in the archive.
 
-**ABQ.Coffee** is [available for acquisition at $100,000](/#acquisition) — escrow-protected via Escrow.com.
+**ABQ.Coffee** is [for sale — serious offers considered](/#acquisition). Transfers go through an escrow provider chosen by buyer and seller.

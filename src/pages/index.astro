@@ -16,15 +16,15 @@ const blurb = 'A short, memorable domain for cafes, roasters, and coffee brands 
 const faqs = [
   {
     q: `Is ${SITE.domain} for sale?`,
-    a: `Yes. ${SITE.domain} is a premium domain name available for acquisition from the owner. Serious buyers can use the inquiry form on this page or email ${SITE.email}. We respond personally within 1–2 business days.`,
+    a: `Yes. ${SITE.domain} is a premium domain name available for acquisition from the owner. Serious buyers can email ${SITE.email} with an offer. Serious offers considered. We respond personally within 1–2 business days.`,
   },
   {
-    q: 'What is the asking price?',
-    a: `The listed acquisition price is ${SITE.priceDisplay} USD, one-time, with full ownership and a clean title. Submit an offer through the inquiry form if you would like to discuss terms.`,
+    q: 'How are offers handled?',
+    a: `Serious offers considered. Email your offer for full ownership and a clean title, and the owner will respond.`,
   },
   {
     q: 'How do I buy this domain?',
-    a: `Send an inquiry through the form on this page or email ${SITE.email} with your offer and timeline. Every transaction is completed through Escrow.com so funds and domain transfer are both protected.`,
+    a: `Email ${SITE.email} with your offer and timeline. Every transaction is completed through an escrow provider chosen by buyer and seller so funds and domain transfer are both protected.`,
   },
   {
     q: 'Who is this domain for?',
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: 'Is the domain transfer safe?',
-    a: 'Yes. Acquisitions are escrow-protected via Escrow.com. The domain has a clean title and transfers to your registrar account, typically within 0–5 business days after cleared payment.',
+    a: 'Yes. Acquisitions are completed through an escrow provider chosen by buyer and seller. The domain has a clean title and transfers to your registrar account, typically within 0–5 business days after cleared payment.',
   },
   {
     q: 'Why does city + category matter for local SEO?',
@@ -123,7 +123,7 @@ const cityPoints = [
           <div class="mt-6 flex flex-col gap-2 sm:mt-8 sm:flex-row sm:gap-3">
             <a href="#cup" class="btn-primary pointer-events-auto">Explore the Brand</a>
             <a href="#acquisition" class="btn-secondary pointer-events-auto">
-              Domain Available — {SITE.priceDisplay}
+              Domain Available — Make an Offer
             </a>
           </div>
         </div>
@@ -241,7 +241,7 @@ const cityPoints = [
           <p class="mt-4 text-base leading-relaxed text-roast-800 sm:text-lg">
             Everything about the offer, the transfer, and the category the name was built for. Something missing?
             <a
-              href={ACQUISITION_MAILTO(`Domain Inquiry: ${SITE.domain}`)}
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20abq.coffee"
               class="font-medium text-roast-950 underline decoration-roast-400 underline-offset-4"
             >
               Ask us directly
